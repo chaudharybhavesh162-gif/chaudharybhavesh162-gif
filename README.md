@@ -1,16 +1,46 @@
-## Hi there 👋
+# 👋 Hi, I'm Bhavesh Chaudhary
 
-<!--
-**chaudharybhavesh162-gif/chaudharybhavesh162-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Tech Learner | Linux & GitHub Enthusiast | Future DevOps Engineer**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+- 🐧 Linux / Ubuntu user  
+- 🔧 Git & GitHub confident  
+- 💻 Learning DevOps & Cloud  
+- 📚 Exploring Docker, Shell Scripting  
+- 🎯 Goal: Become a skilled DevOps Engineer  
+
+---
+
+## 🛠️ Tech Stack
+### 🚀 Tools & Technologies
+- 🐧 Linux (Ubuntu)
+- 🔧 Git & GitHub
+- 📦 Docker (Learning)
+- 🐚 Bash / Shell Scripting
+- 🧠 VS Code
+
+---
+
+## 📊 GitHub Stats
+![Bhavesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=chaudharybhavesh162-gif&show_icons=true&theme=radical)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=chaudharybhavesh162-gif&layout=compact&theme=radical)
+
+---
+
+## 🔥 What I'm Currently Doing
+- ✅ Improving Git & GitHub workflow
+- 📦 Learning Docker & Containers
+- 🐧 Practicing Linux Commands
+- 📜 Writing Shell Scripts
+
+---
+
+## 🌐 Connect With Me
+- 💼 GitHub: https://github.com/chaudharybhavesh162-gif
+- 📧 Email: chaudharybhavesh162@gmail.com
+
+............
+
